@@ -1,0 +1,69 @@
+/* Gradient Background */
+body {
+  font-family: Arial, sans-serif;
+  /* background: linear-gradient(to right, #d2ff08, #00f2fe); */
+  color: #ffffff;
+}
+
+/* Navbar Styling */
+.navbar {
+  background: linear-gradient(to right, #141e30, #243b55);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 100px 0;
+  background: linear-gradient(to right, #0ba6ff, #3c01d0);
+
+  color: white;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+}
+.card-body img {
+  width: 300px;
+  height: 300px;
+  border-radius: 3px;
+}
+.BuyButton {
+  border: none;
+  padding: 5px 60px;
+  border-radius: 3px;
+  background-color: #ffffff;
+  color: #000000;
+  gap: 10px;
+}
+.Buy {
+  border: none;
+  padding: 5px 30px;
+  border-radius: 3px;
+}
+/* Gradient Cards */
+.gradient-card {
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.gradient-card:hover {
+  transform: translateY(-5px);
+}
+.text-center {
+  font-weight: bold;
+  border-radius: 3px;
+  background: linear-gradient(to right, #0ba6ff, #3c01d0);
+}
+.text {
+  text-align: center;
+}
+.mb-3 {
+  color: #000000;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(to right, #0044c1, #69a0df);
+  padding: 20px 0;
+}
